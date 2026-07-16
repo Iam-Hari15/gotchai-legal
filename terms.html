@@ -68,10 +68,32 @@
     padding: 16px 20px;
     margin-top: 16px;
   }
+  .doc-toggle {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 24px;
+  }
+  .doc-toggle a {
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #666;
+  }
+  .doc-toggle a.active {
+    background: #f7f6fc;
+    color: #1a1a1a;
+  }
 </style>
 </head>
 <body>
 <div class="container">
+
+<div class="doc-toggle">
+  <a href="/privacy">Privacy Policy</a>
+  <a href="/terms" class="active">Terms of Use</a>
+</div>
 
 <h1>Terms of Use</h1>
 <div class="updated">Last Updated: [DATE]</div>
